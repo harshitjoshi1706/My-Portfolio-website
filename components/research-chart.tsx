@@ -1,0 +1,7 @@
+'use client';
+import { motion, useReducedMotion } from 'motion/react';
+import { editorialEase } from './editorial-motion';
+export function ResearchChart({ results }: { results: { strategy: string; clean: number; severe: number }[] }) {
+  const reduced = useReducedMotion();
+  return <><div className="chart-legend"><span><i/>Clean</span><span><i/>Severe noise</span></div><svg className="retrieval-chart" viewBox="0 0 460 290" role="img" aria-labelledby="retrieval-chart-title"><title id="retrieval-chart-title">Hit at five retrieval rates: clean versus severe formatting noise, on a zero to one hundred percent scale.</title>{[0, 25, 50, 75, 100].map(n => <g key={n}><path d={`M${100 + n * 2.8} 8V260`} stroke="currentColor" opacity=".14"/><text x={100 + n * 2.8} y="282" className="axis-label" textAnchor="middle">{n}%</text></g>)}{results.map((r, i) => <g key={r.strategy}><text x="0" y={i * 64 + 30} className="strategy-label">{r.strategy}</text>{[r.clean, r.severe].map((value, j) => <g key={j}><motion.path d={`M100 ${i * 64 + 20 + j * 17}h${value * 2.8}`} stroke={j ? 'var(--chart-accent)' : 'var(--chart-clean)'} strokeWidth="8" pathLength="1" strokeDasharray="1" initial={false} whileInView={reduced ? undefined : { strokeDashoffset: [1, 0] }} viewport={{ once: true }} transition={{ duration: 1.1, delay: i * 0.1, ease: editorialEase }}/><text x={110 + value * 2.8} y={i * 64 + 24 + j * 17} className="chart-value">{value.toFixed(2)}</text></g>)}</g>)}</svg></>;
+}

@@ -22,7 +22,8 @@ export const siteUrl = configuredDomain.replace(/\/$/, '') || null;
 export const skills = [
   { name: 'Languages', items: ['Python', 'JavaScript', 'TypeScript', 'HTML', 'CSS'] },
   { name: 'Frontend', items: ['React', 'Next.js', 'Tailwind CSS', 'Zustand', 'TanStack Router', 'Recharts'] },
-  { name: 'Backend & data', items: ['Node.js', 'Express.js', 'FastAPI', 'REST APIs', 'JWT', 'MongoDB', 'ChromaDB'] },
+  { name: 'Backend engineering', items: ['Node.js', 'Express.js', 'FastAPI', 'REST APIs', 'JWT'] },
+  { name: 'Databases', items: ['MongoDB', 'ChromaDB', 'FAISS'] },
   { name: 'Engineering tools', items: ['Git', 'GitHub', 'Docker', 'GitHub Actions', 'Vercel', 'Vitest', 'Supertest'] },
   { name: 'AI & retrieval', items: ['RAG', 'FAISS', 'Sentence Transformers', 'Ollama', 'Streamlit', 'Retrieval evaluation'] },
 ];

@@ -1,3 +1,9 @@
+# Redesign verification — 11 December 2026
+
+See [REDESIGN.md](REDESIGN.md) for the implementation, asset provenance and complete validation notes. Lint, TypeScript, Webpack production build and 14 installed-Chrome Playwright checks passed. Tests cover both configured projects, seven viewport widths, accessibility in both themes, routes, filters, responsive portraits, optimization, clipboard, no-JavaScript rendering, reduced motion and browser errors. Desktop/mobile screenshots were visually inspected. No new dependency, commit, push or deployment was introduced. The original report below is historical; no new Lighthouse score or third-party backend verification is claimed.
+
+---
+
 # Verification report — 14 October 2026
 
 ## Completed checks

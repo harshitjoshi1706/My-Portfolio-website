@@ -87,3 +87,11 @@ Public profile and repositories were inspected on 14 October 2026. See `VERIFICA
 ## Design and performance
 
 Server-rendered static routes, localized client components, Next.js image optimization, zero external font requests (system sans-serif/monospace stacks), restrained Motion transitions, semantic sections, a skip link, keyboard focus styles, reduced-motion CSS, and a persistent theme toggle. No database or login is included. Lighthouse scores have not been measured or claimed.
+
+## Editorial redesign
+
+The homepage now uses a layered portrait/name composition, editorial project rows, source-based system diagrams, measured SVG research charts, a typographic skills index and an oversized contact section. Motion is reused for layout filtering and restrained parallax; desktop cursor effects respect touch and reduced-motion settings. Both themes remain available, with paper as the default.
+
+See [REDESIGN.md](REDESIGN.md) for changed files, asset replacement, animation behavior, evidence boundaries and validation. Portraits live in `public/images/`; the originals in `images/` remain untouched. No new runtime dependencies were introduced.
+
+For local environments that block Turbopack worker ports, build with `npm run build -- --webpack`. To run tests using an existing Chrome installation, use `PLAYWRIGHT_CHANNEL=chrome npm run test:e2e` after building and stopping the development server.
